@@ -43,7 +43,7 @@
     </div>
   </div>
 
-  <footer style="position: fixed; bottom: 0; left: 0; right: 0; background: #fff; border-top: 1px solid #ede9df; padding: 12px 16px; z-index: 100;">
+  <footer style="position: fixed; bottom: 0; left: 0; right: 0; background: #fff; border-top: 1px solid #ede9df; padding: 12px 16px; padding-bottom: max(12px, env(safe-area-inset-bottom)); z-index: 100;">
     <form @submit.prevent="addItem" style="display: flex; gap: 8px; max-width: 560px; margin: 0 auto;">
       <div style="flex: 1; position: relative;">
         <input
