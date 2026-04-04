@@ -1,5 +1,5 @@
 <template>
-  <div style="background: #f5f4f0; min-height: 100vh; padding-bottom: 80px; box-sizing: border-box;">
+  <div style="background: #f5f4f0; min-height: 100dvh; padding-bottom: 80px; box-sizing: border-box;">
     <div style="max-width: 560px; margin: 0 auto; padding: max(32px, env(safe-area-inset-top)) 20px 20px;">
 
       <h1 style="font-size: 22px; font-weight: 700; color: #3b3a8f; margin: 0 0 24px;">
@@ -127,6 +127,7 @@ const { mutate: createItem, loading: adding } = useMutation(CREATE_ITEM_MUTATION
 async function addItem() {
   await createItem({ productName: newItemName.value })
   newItemName.value = ''
+  window.scrollTo({ top: 0, behavior: 'instant' })
 }
 
 const { mutate: buyItem } = useMutation(BUY_ITEM_MUTATION, {
