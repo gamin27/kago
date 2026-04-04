@@ -1,6 +1,6 @@
 <template>
-  <div style="background: #f5f4f0; min-height: 100dvh; padding-bottom: 80px; box-sizing: border-box;">
-    <div style="max-width: 560px; margin: 0 auto; padding: max(32px, env(safe-area-inset-top)) 20px 20px;">
+  <div style="background: #f5f4f0; display: flex; flex-direction: column; height: 100dvh;">
+    <div style="flex: 1; overflow-y: auto; max-width: 560px; width: 100%; margin: 0 auto; padding: max(32px, env(safe-area-inset-top)) 20px 20px; box-sizing: border-box;">
 
       <h1 style="font-size: 22px; font-weight: 700; color: #3b3a8f; margin: 0 0 24px;">
         買い物リスト
@@ -43,7 +43,7 @@
     </div>
   </div>
 
-  <footer style="position: fixed; bottom: 0; left: 0; right: 0; background: #fff; border-top: 1px solid #ede9df; padding: 12px 16px; padding-bottom: max(12px, env(safe-area-inset-bottom)); z-index: 100;">
+  <footer style="background: #fff; border-top: 1px solid #ede9df; padding: 12px 16px; padding-bottom: max(12px, env(safe-area-inset-bottom)); flex-shrink: 0;">
     <form @submit.prevent="addItem" style="display: flex; gap: 8px; max-width: 560px; margin: 0 auto;">
       <div style="flex: 1; position: relative;">
         <input
