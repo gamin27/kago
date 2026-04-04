@@ -6,9 +6,9 @@ class GraphqlController < ApplicationController
   # but you'll have to authenticate your user separately
   # protect_from_forgery with: :null_session
 
+  skip_before_action :verify_authenticity_token
   before_action :set_auth_header_from_cookie
   before_action :authenticate_user!
-  protect_from_forgery with: :null_session
 
   def execute
     variables = prepare_variables(params[:variables])
