@@ -48,13 +48,18 @@ end
 group :development do
   # Use console on exceptions pages [https://github.com/rails/web-console]
   gem "web-console"
+  gem "dotenv-rails"
 end
 
 gem 'graphql'
 gem 'pundit'
 gem 'devise'
+gem 'devise-jwt'
 gem 'shrine'
 gem 'paranoia'
 gem 'aasm'
 gem 'ridgepole'
 gem 'sidekiq'
+gem 'rack-cors'
+gem "graphiql-rails", group: :development
+gem "vite_rails"
