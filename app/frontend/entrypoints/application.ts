@@ -1,4 +1,4 @@
-import { createApp, provide, h } from 'vue'
+import { createApp } from 'vue'
 import { ApolloClient, InMemoryCache, createHttpLink } from '@apollo/client/core'
 import { DefaultApolloClient } from '@vue/apollo-composable'
 import { createRouter, createWebHistory } from 'vue-router'
@@ -20,12 +20,8 @@ const router = createRouter({
   routes,
 })
 
-const app = createApp({
-  setup() {
-    provide(DefaultApolloClient, apolloClient)
-  },
-  render: () => h(App),
-})
+const app = createApp(App)
 
+app.provide(DefaultApolloClient, apolloClient)
 app.use(router)
 app.mount('#app')
