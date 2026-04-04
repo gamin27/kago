@@ -41,9 +41,8 @@
         </button>
       </div>
     </div>
-  </div>
 
-  <footer style="background: #fff; border-top: 1px solid #ede9df; padding: 12px 16px; padding-bottom: max(12px, env(safe-area-inset-bottom)); flex-shrink: 0;">
+    <footer style="background: #fff; border-top: 1px solid #ede9df; padding: 12px 16px; padding-bottom: max(12px, env(safe-area-inset-bottom)); flex-shrink: 0;">
     <form @submit.prevent="addItem" style="display: flex; gap: 8px; max-width: 560px; margin: 0 auto;">
       <div style="flex: 1; position: relative;">
         <input
@@ -78,7 +77,8 @@
         {{ adding ? '...' : '追加' }}
       </button>
     </form>
-  </footer>
+    </footer>
+  </div>
 </template>
 
 <script setup lang="ts">
